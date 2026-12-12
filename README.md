@@ -96,7 +96,7 @@ I'm a Communication and Multimedia student with one foot in code and the other i
   <a href="https://www.linkedin.com/in/RaiMonteiro"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.hackerrank.com/profile/Cisco2000"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
   <a href="https://exercism.org/profiles/O-TEU-USERNAME"><img src="https://img.shields.io/badge/Exercism-009CAB?style=for-the-badge&logo=exercism&logoColor=white" alt="Exercism" /></a>
-  <a href="https://www.codecademy.com/profiles/O-TEU-USERNAME"><img src="https://img.shields.io/badge/Codecademy-1F4056?style=for-the-badge&logo=codecademy&logoColor=white" alt="Codecademy" /></a>
+  <a href="https://www.codecademy.com/profiles/Cisco_2000"><img src="https://img.shields.io/badge/Codecademy-1F4056?style=for-the-badge&logo=codecademy&logoColor=white" alt="Codecademy" /></a>
 </p>
 
 ---
