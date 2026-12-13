@@ -3,12 +3,6 @@
 <p align="center">
   <em>Game Developer | Software & Web Developer</em>
 </p>
-<!--
-<p align="center">
-  <img src="https://img.shields.io/github/followers/RaiMonteiro?style=for-the-badge&logo=github&label=Seguidores" alt="Seguidores" />
-  <img src="https://komarev.com/ghpvc/?username=RaiMonteiro&style=for-the-badge&label=Visitas" alt="Visitas ao perfil" />
-</p>
--->
 
 ---
 
@@ -66,27 +60,6 @@ I'm a Communication and Multimedia student with one foot in code and the other i
   <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
   <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
 </p>
-<!-- > 💡 Apaga os badges que não usas e acrescenta outros em [shields.io](https://shields.io) ou [simpleicons.org](https://simpleicons.org). -->
-
-<!--
----
-
-## 🚀 Projetos em destaque
-
-| Projeto | Descrição | Tecnologias |
-| --- | --- | --- |
-| [**Projeto 1**](https://github.com/O-TEU-USERNAME/projeto-1) | Descrição curta do que faz e para quê | HTML, CSS, JS |
-| [**Projeto 2**](https://github.com/O-TEU-USERNAME/projeto-2) | Descrição curta do que faz e para quê | Bootstrap, JS |
-| [**Projeto 3**](https://github.com/O-TEU-USERNAME/projeto-3) | Descrição curta do que faz e para quê | A tua stack |
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=RaiMonteiro&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RaiMonteiro&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
-</p>
--->
 
 ---
 
@@ -99,8 +72,3 @@ I'm a Communication and Multimedia student with one foot in code and the other i
 </p>
 
 ---
-<!--
-<p align="center">
-  ⭐ Se gostaste de algum dos meus projetos, deixa uma estrela!
-</p>
--->
